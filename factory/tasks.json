@@ -1,0 +1,98 @@
+[
+  {
+    "id": "M1",
+    "title": "Baseline",
+    "acceptance": "Inventory legacy bot/core and commands; reproducible synthetic render fixtures, performance harness, cold/warm benchmarks and bottleneck report; retain old implementation.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_baseline.py"
+    ]
+  },
+  {
+    "id": "M2",
+    "title": "Core",
+    "acceptance": "Extract installable offline core and CLI; legacy compatibility; validation, migration, no Discord/Mongo imports; tests for standalone render.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_core.py"
+    ]
+  },
+  {
+    "id": "M3",
+    "title": "Rendering",
+    "acceptance": "Implement SVG+JSON renderer, deterministic typography, Pillow artwork pipeline, segmentation cache, worker limits; compare performance and model quality; document licensing.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_rendering.py"
+    ]
+  },
+  {
+    "id": "M4",
+    "title": "Legacy layouts",
+    "acceptance": "Migrate authorized legacy layouts to SVG; render reference cases with visual diffs, document tolerances and inspection; preserve card dimensions and 3D effect.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_legacy_layouts.py"
+    ]
+  },
+  {
+    "id": "M5",
+    "title": "New sets",
+    "acceptance": "Research official rules and functional layout requirements; implement verified content packs and original/authorized layouts, front/back and edge cases; document gaps.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_content_packs.py"
+    ]
+  },
+  {
+    "id": "M6",
+    "title": "Community packs",
+    "acceptance": "Namespaced custom rules, keywords, parameters, locales, resources, import/export and safe SVG/ZIP validation; test hostile inputs and round trip.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_custom_packs.py"
+    ]
+  },
+  {
+    "id": "M7",
+    "title": "Bot",
+    "acceptance": "Modernize async Discord adapter, mock interactions, ownership, queue, migration dry-run, Docker and regression; no real Discord calls.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_bot.py"
+    ]
+  },
+  {
+    "id": "M8",
+    "title": "Buddy planning",
+    "acceptance": "Inspect GUIforCardGenerator branch if available; design offline editor integration and sync, document decisions and test core interface; no full UI build yet.",
+    "gate": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_buddy_contract.py"
+    ]
+  }
+]
