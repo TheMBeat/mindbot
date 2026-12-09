@@ -1,0 +1,5 @@
+# Mindbot 2.0
+Work only on the current factory task. Read factory/PLAN.md and factory/tasks.json first.
+Keep main and legacy behavior intact. Work on v2/factory or a dedicated descendant branch. Never push, merge, deploy, publish, rewrite history or access production data automatically. Never reveal or use legacy credentials. Use synthetic fixtures; inspect licenses before using third-party assets or models. Do not copy proprietary artwork; migrate only authorized assets and create original functional templates otherwise.
+Use small reversible changes, tests and reproducible evidence. Never weaken tests to pass. Document blockers honestly. No unrelated CardBuilder work. Buddy implementation is deferred until core and bot are stable.
+For each task run its acceptance checks, record commands and measured results in factory/evidence/<id>.md, and report PASS only when all criteria are met. Do not edit the factory acceptance criteria or state to manufacture success. If blocked, record BLOCKED and explain. No commits from the agent; the runner checkpoints successful work locally.
